@@ -7,11 +7,11 @@ error_reporting(E_ALL);
 ini_set('display_errors', 1);
 
 // Your Authorize.Net API credentials
-$apiLoginId = "	3Q43X7ny6WZ";
-$transactionKey = "aKE2ex9puMQU";
+$apiLoginId = "	";
+$transactionKey = "";
 $merchantAuthentication = new Anet\MerchantAuthenticationType();
-$merchantAuthentication->setName("3Q43X7ny6WZ");
-$merchantAuthentication->setTransactionKey("66y2dNC9k6U4H9tQ");
+$merchantAuthentication->setName("");
+$merchantAuthentication->setTransactionKey("");
 
 // ✅ Create the request object
 $request = new Anet\GetHostedPaymentPageRequest();

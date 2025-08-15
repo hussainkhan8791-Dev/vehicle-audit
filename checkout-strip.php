@@ -247,7 +247,7 @@
 
  
     document.addEventListener("DOMContentLoaded", function () {
-        var stripe = Stripe("pk_test_51Qw50AHll8gbbcQHsuO5KhCaWcHbhhkthiqQY3frBKpp9mTyNx2YjFbP9jtDw9a47i9ABfUAa6fSsqbmoapb8vdF00CuN96c3S"); 
+        var stripe = Stripe(""); 
         var elements = stripe.elements();
 
         // Style for the Card Element

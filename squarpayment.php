@@ -9,7 +9,7 @@ use Square\Models\Money;
  // Replace with your Square Sandbox Access Token
 
 $squareClient = new SquareClient([
-    'accessToken' => 'EAAAl4J36nk2WLdcm3kukFvfH4YTKExKTV2FEN5xkcMJYzQrA5sL3jRf6cDlQ-Iz',
+    'accessToken' => '',
     'environment' => 'sandbox' // Use 'production' for live payments
 ]);
 

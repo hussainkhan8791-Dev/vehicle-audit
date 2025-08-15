@@ -248,7 +248,7 @@
     <script>
    async function initializeSquare() {
     try {
-        const payments = Square.payments("sandbox-sq0idb-bZnrUpT3o8ojg19oQkD_jw", "LDM83RCTRFCEQ");
+        const payments = Square.payments("sandbox-sq0idb-", "");
         const card = await payments.card();
         await card.attach("#card-container");
 

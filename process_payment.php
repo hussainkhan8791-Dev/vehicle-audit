@@ -1,7 +1,7 @@
 <?php
 require 'vendor/autoload.php';
 
-\Stripe\Stripe::setApiKey('sk_test_51Qw50AHll8gbbcQHcC6f75h1ElLWTBQtR74Z2TG6CEosSOrtDAg2eGYT4RvsdiMo5oqJeJefdiE8UG5QUUfHeQmc007SMTZ1FS'); // Replace with your Secret Key
+\Stripe\Stripe::setApiKey(''); // Replace with your Secret Key
 
 header('Content-Type: application/json');
 
