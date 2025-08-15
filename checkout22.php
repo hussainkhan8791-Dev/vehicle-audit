@@ -22,7 +22,7 @@ if (!isset($_POST['price'])) {
 }
 
 ?>
-<script src="https://www.paypal.com/sdk/js?client-id=AeOHRxXy3ILecP_jrNJCFKjfbOK3Jhk4kS-Kp94ObrvDFykwV0WVJTlAnAgrFiwc9URhiHeP665Nyu-6&currency=<?php echo htmlspecialchars($currency); ?>"></script>
+<script src="https://www.paypal.com/sdk/js?client-id=ency=<?php echo htmlspecialchars($currency); ?>"></script>
 
   <style>
       

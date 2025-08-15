@@ -45,12 +45,7 @@ use QuickBooksOnline\API\Facades\Payment;
 
 //     echo "OAuth success! You can now create customers and process payments.";
 // }
-$OAuthUrl = "https://appcenter.intuit.com/connect/oauth2?" .
-    "client_id=ABVu8adHgPwsig2Xgn2jokVKb62Ac58xKaXqzAhzoFDYkdbtlU" .
-    "&scope=com.intuit.quickbooks.payment" .
-    "&redirect_uri=https://developer.intuit.com/v2/OAuth2Playground/RedirectUrl" .
-    "&response_type=code" .
-    "&state=NMENC";
+$OAuthUrl = "";
 // Step 3: Redirect user to QuickBooks for OAuth if no code is received yet
 
     // OAuth login URL
