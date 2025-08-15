@@ -1,0 +1,9 @@
+{
+    "require": {
+        "stripe/stripe-php": "^16.5",
+        "square/square": "^41.0",
+        "authorizenet/authorizenet": "^2.0",
+        "paypal/rest-api-sdk-php": "^1.6",
+        "quickbooks/v3-php-sdk": "^6.2"
+    }
+}
